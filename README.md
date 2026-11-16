@@ -4,19 +4,21 @@
 
 | Base compound | Charge | Multiplicity | Cartesian coordinates |
 |:-------------:|:------:|:------------:|:----------------------|
-| 10            | 0      | 1            | [S0_10_0_1.xyz]()     |
-| 10•-          | -1     | 2            | [S0_10_-1_2.xyz]()     |
-| [10+H]•       | 0      | 2            | [S0_10H_0_2.xyz]()     |
+| 10            | 0      | 1            |  |
+| 10•-          | -1     | 2            |  |
+| [10+H]•       | 0      | 2            |  |
 
 ## C8-substituted flavin
 
 | Base compound | Charge | Multiplicity | Cartesian coordinates |
 |:-------------:|:------:|:------------:|:----------------------|
-| 58            | -1     | 1            |       |
-| 59            | 0      | 1            |       |
-| 60            | 0      | 1            |       |
-| 61            | -1     | 1            |       |
-| 12            | 0      | 1            |       |
+| 61 (eq)       | -1     | 1            | [S0_min_61_-1_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_min_61_-1_1.xyz) |
+| 58 (eq)       | -1     | 1            | [S0_min_58_-1_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_min_58_-1_1.xyz) |
+| 59 (eq)       | 0      | 1            | [S0_min_59_0_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_min_59_0_1.xyz) |
+| 59-60 (TS)       | 0      | 1            | [S0_TS_59-60_0_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_TS_59-60_0_1.xyz) |
+| 60 (eq)       | 0      | 1            | [S0_min_60_0_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_min_60_0_1.xyz) |
+| 60-12 (TS)       | 0      | 1            | [S0_TS_60-12_0_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_TS_60-12_0_1.xyz) |
+| 12 (eq)       | 0      | 1            | [S0_min_12_0_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_min_12_0_1.xyz) |
 
 ## C7-substituted flavin
 
