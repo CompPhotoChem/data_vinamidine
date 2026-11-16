@@ -4,7 +4,7 @@
 
 | Base compound | Charge | Multiplicity | Cartesian coordinates |
 |:-------------:|:------:|:------------:|:----------------------|
-| **10**        | 0      | 1            |  |
+| **10**        | 0      | 1            | [S0_min_10_0_1.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/S0_min_10_0_1.xyz) |
 | *10•-*        | -1     | 2            | [D1_min_10_-1_2.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/D1_min_10_-1_2.xyz) |
 | *[10+H]•*     | 0      | 2            | [D1_min_10+H_0_2.xyz](https://github.com/CompPhotoChem/data_vinamidine/blob/main/geometries/D1_min_10+H_0_2.xyz) |
 
