@@ -1,5 +1,6 @@
 # Computational Supplementary Data
 
+All reported minima are obtained at B3LYP/def2-TZVP/IEFPCM(MEthanol)/GD3BJ level using the Gaussian 16 software.
 ## Unsubstituted flavin
 
 | Base compound | Charge | Multiplicity | Cartesian coordinates |
