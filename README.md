@@ -31,4 +31,4 @@ All reported minima are obtained at B3LYP/def2-TZVP/IEFPCM(Methanol)/GD3BJ level
 
 ---
 
-![Zenodo]()
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746666.svg)](https://doi.org/10.5281/zenodo.24746666)
